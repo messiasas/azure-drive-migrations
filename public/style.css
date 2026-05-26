@@ -1,0 +1,15 @@
+body {
+    font-family: Arial;
+    padding: 40px;
+}
+
+button {
+    padding: 10px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+pre {
+    background: #eee;
+    padding: 20px;
+}
